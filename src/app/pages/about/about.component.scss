@@ -1,0 +1,21 @@
+/* Styles only for the "about" page. Global styles are in src/styles.css */
+
+/* Founder note */
+.fnote-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);gap:clamp(32px,5vw,72px);align-items:start}
+.fnote-card{position:relative;margin:0;border-radius:24px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 30px 60px -30px rgba(27,24,64,.45)}
+.fnote-card img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.fnote-card figcaption{position:absolute;left:0;right:0;bottom:0;padding:64px 24px 22px;color:#fff;background:linear-gradient(to top,rgba(27,24,64,.95),rgba(27,24,64,0))}
+.fnote-card figcaption b{display:block;font-size:1.5rem;margin-top:8px}
+.fnote-card figcaption small{opacity:.8;font-size:.9rem}
+.fnote-badge{display:inline-block;background:var(--marigold);color:var(--ink);font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:999px}
+.fnote-quote{font-size:1.2rem;line-height:1.5;margin-top:22px}
+.fnote-body p+p{margin-top:16px}
+.fnote-facts{margin:26px 0 30px;display:grid;gap:10px}
+.fnote-facts div{display:flex;gap:18px}
+.fnote-facts dt{font-weight:700;min-width:130px}
+.fnote-facts dd{margin:0}
+@media(max-width:900px){.fnote-grid{grid-template-columns:1fr}.fnote-card{max-width:420px}.fnote-facts div{flex-direction:column;gap:2px}}
+
+/* Team: 11 members, last one centred under the 2 full rows of 5 */
+.team-sec .btn-row{margin-top:36px}
+@media(min-width:1101px){.team-sec .team .member:nth-child(11){grid-column:3}}
